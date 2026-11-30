@@ -1,0 +1,9 @@
+
+.vscode/
+*.swp
+.DS_Store
+
+
+texteditor/kilo
+*.o
+*.out
