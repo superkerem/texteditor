@@ -171,7 +171,6 @@ void editorRefreshScreen(){
 	abFree(&ab);
 }
 
-
 /*** input ***/
 
 void editorMoveCursor(char key){
